@@ -1,4 +1,3 @@
-import React from "react";
 import "./Hero.css";
 import { FaCalculator, FaShareAlt, FaLanguage } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
@@ -64,9 +63,9 @@ export default function Hero(props) {
             </div>
           </div>
         ) : (
-          <a href={props.url} className={props.btnclass}>
+          <button onClick={props.onClick} className={props.btnclass}>
             {props.buttontext}
-          </a>
+          </button>
         )}
       </div>
     </div>
